@@ -1,7 +1,10 @@
+## Goals
+### Required knowledge
 ## Project scope
 ## Team
 ### Roles and responsibilities
 ### Responsibility assignment
+## Work methodology
 ## Action Point List
 ## Project Model
 ## Time plan
