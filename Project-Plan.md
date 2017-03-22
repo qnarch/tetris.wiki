@@ -9,22 +9,32 @@
 ### Roles and responsibilities
 
 #### Lead Artist
+Responsibilities:
+* Ensure that the game art- and sound being produced by the team members is on par with the Art Style section in the Game Design Document.
+* Delegate the game art- and sound production to all team member who work in the art department.
+* Ensure that game art- and sound production is coherent with the project timeline in the project plan, and that all milestones and deadlines are met.
+* Communicate openly and efficiently with the project planner if any issues arise that will delay the game art- or sound production to the point where deadlines may be missed.
 
-#### Lead Developer
+#### Lead programmer
+Responsibilities:
+* Delegate the upcoming programming tasks to all team member who work in the programming department.
+* Ensure that game development and programming is coherent with the project timeline in the project plan, and that all milestones and deadlines are met.
+* Communicate openly and efficiently with the project planner if any issues arise that will delay the game development or programming to the point where deadlines may be missed.
 
 #### Internal Systems Manager
+Responsibilities:
 
 #### Project Planner
-
 Responsibilities:
 * Maintain the Github wiki along with the Project Plan and the Game Design Document.
 * Lead the discussion of project management, design philosophy and potential design changes during the weekly meetings.
-* Set a project timeline with milestones and deadlines, and update this as neccessary.
-* Verify that the other team members are up to date with the project timeline.
+* Set a project timeline with milestones and deadlines together with the managers of each department, and update this as neccessary.
+* Ensure that the other team members are up to date with the project timeline.
 * Respond to questions about design philosophy and project planning.
 * Regularily review the latest bulid of the game and verify that the direction as specified in the Game Design Document is being maintained.
 
 #### Test Leader
+Responsibilities:
 * Create and maintain a test protocol, consisting of questions to be answered by the test conductors, and actions to be performed by the testers.
 * Update the test protocol, if so is decided by the team.
 * Maintain and communicate with a pool of outside testers.
@@ -32,6 +42,7 @@ Responsibilities:
 * Summarize test data into a results report, which is to be published. Present the test data during the weekly meetings, if decided by the team.
 
 #### Marketing Manager
+Responsibilities:
 * 
 
 ### Responsibility assignment
