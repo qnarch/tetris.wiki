@@ -24,13 +24,21 @@ Engine: Löve2D 0.10
 
 ### Definitions
 
-**Field of play** - The screen space where a single player's game instance is presented.
+**Field of play** - The screen space where a single player's game instance is presented. Consists of a 10x20 grid where each grid unit may or may not be occupied by a block.
+
+**Block** - A single square unit in the play field. Each block has a coordinate and a color assigned to it.
+
+**Shape** - The de-facto configurations which the blocks appear in. The active block is controlled by the player, and may be moved horisontally and rotated. The following configurations will appear:
 
 ### Presentation
 
 ### Rules
 
 #### Core gameplay loop
+
+The player assumes control of a play field where a random sequence of shapes fall down the play field, one at a time. The shape that is currently falling will be refered to as the "active" shape, and the player may control the active shape by moving it sideways and rotating it by 90 degree units. When the active shape touches the bottom border of the play field, or any other shapes, the shapes is fixed and a new random active shape spawns at the top center of the play field. The aim is to create a horizontal line that spans the entire play field and goes not contain gaps. When such a line is formed, it disappears, and any block above the deleted line will move down by 1 unit. The game ends when the stack of fixed shapes reaches the top of the playing field.
+
+Shapes are capable of single, double and quadruple clears, where one shape will contribute to more than one line when it enters the fixed state. This will remove all the lines, and cause the remaining blocks above to move down by the corresponding amount of units.
 
 #### Multiplayer
 
