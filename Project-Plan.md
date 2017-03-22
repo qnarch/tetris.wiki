@@ -46,8 +46,10 @@ Responsibilities:
 
 #### Marketing Manager
 Responsibilities:
-* 
+* Maintain social media channels
 
+#### Purchasing Managar:
+Responsibilities:
 ### Responsibility assignment
 
 * **Team member:** Alexander Hjelm - Project Planner
