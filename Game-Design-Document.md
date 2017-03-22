@@ -42,7 +42,13 @@ Up to 5 players may compete at once, each with their own field of play. All play
 
 ### Power ups
 
+Power ups are abilities that are occasionally awarded to a player. These abilities are queued upon being obtained, and may be used by the player when they desire. All the power-ups have effects that are beneficial to the user, and will either change the state of the user's play field or the opponents'.
 
+The exact conditions for obtaining a power-up are as follows: ...
+
+The following power-ups are available:
+
+* **Board swap** - Switches the play field of the user with the one of a selected opponent. The user may use this to gain control of a less cluttered field of play and thus stay alive longer.
 
 ## Network
 
