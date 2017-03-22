@@ -41,8 +41,16 @@ Engine: Löve2D 0.10
 ### GFX
 
 #### In-game sprites
+* Background UI
+* 2D grid (background)
+* Tile/Block (multicolored)
 
 #### Menu sprites
+
+* Menu border
+* Button
+* Slider
+* Dropdown menu
 
 ### SFX
 
