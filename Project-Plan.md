@@ -48,7 +48,7 @@ Responsibilities:
 Responsibilities:
 * Maintain social media channels
 
-#### Purchasing Managar:
+#### Purchasing Manager:
 Responsibilities:
 ### Responsibility assignment
 
