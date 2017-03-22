@@ -8,6 +8,11 @@
 
 ### Roles and responsibilities
 
+#### Internal Systems Manager
+Responsibilities:
+* Set up and maintain the communications- and project management systems that are in use by the team, this being primarily Github, Slack and the Skype conference.
+* Host the kanban board system and ensure its uptime, as well as ensure that the board is continously backed up.
+
 #### Lead Artist
 Responsibilities:
 * Ensure that the game art- and sound being produced by the team members is on par with the Art Style section in the Game Design Document.
@@ -22,10 +27,10 @@ Responsibilities:
 * Ensure that game development and programming is coherent with the project timeline in the project plan, and that all milestones and deadlines are met.
 * Communicate openly and efficiently with the project planner if any issues arise that will delay the game development or programming to the point where deadlines may be missed.
 
-#### Internal Systems Manager
+#### Marketing Manager
 Responsibilities:
-* Set up and maintain the communications- and project management systems that are in use by the team, this being primarily Github, Slack and the Skype conference.
-* Host the kanban board system and ensure its uptime, as well as ensure that the board is continously backed up.
+* Maintain social media channels, including the steam greenlight campaign, and regularily post updates that are relevant to the game development and of interest to the target audience.
+* Maintain the product pages on the online marketplaces where the game is published, incuding the steam product page.
 
 #### Project Planner
 Responsibilities:
@@ -36,6 +41,13 @@ Responsibilities:
 * Respond to questions about design philosophy and project planning.
 * Regularily review the latest bulid of the game and verify that the direction as specified in the Game Design Document is being maintained.
 
+#### Purchasing Manager:
+Responsibilities:
+* Keep record of all purchases made on the game's behalf, including server hosting, publishing fees and promotional campaigns and material.
+* Perform all purchases related the the project.
+* Create, publish and maintain a project budget.
+* Keep a record over all sources of income, as well as all monetary contributions by the team members.
+
 #### Test Leader
 Responsibilities:
 * Create and maintain a test protocol, consisting of questions to be answered by the test conductors, and actions to be performed by the testers.
@@ -43,18 +55,6 @@ Responsibilities:
 * Maintain and communicate with a pool of outside testers.
 * Schedule testing sessions with outside testers and test-conducting team members.
 * Summarize test data into a results report, which is to be published. Present the test data during the weekly meetings, if decided by the team.
-
-#### Marketing Manager
-Responsibilities:
-* Maintain social media channels, including the steam greenlight campaign, and regularily post updates that are relevant to the game development and of interest to the target audience.
-* Maintain the product pages on the online marketplaces where the game is published, incuding the steam product page.
-
-#### Purchasing Manager:
-Responsibilities:
-* Keep record of all purchases made on the game's behalf, including server hosting, publishing fees and promotional campaigns and material.
-* Perform all purchases related the the project.
-* Create, publish and maintain a project budget.
-* Keep a record over all sources of income, as well as all monetary contributions by the team members.
 
 ### Responsibility assignment
 
