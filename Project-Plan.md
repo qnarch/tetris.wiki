@@ -24,7 +24,7 @@ Responsibilities:
 
 #### Internal Systems Manager
 Responsibilities:
-* Set up and maintain the communications systems that are in use by the team, this being primarily Github, Slack and the Skype conference.
+* Set up and maintain the communications- and project management systems that are in use by the team, this being primarily Github, Slack and the Skype conference.
 * Host the kanban board system and ensure its uptime, as well as ensure that the board is continously backed up.
 
 #### Project Planner
