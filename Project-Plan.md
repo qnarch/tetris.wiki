@@ -46,10 +46,13 @@ Responsibilities:
 
 #### Marketing Manager
 Responsibilities:
-* Maintain social media channels
+* Maintain social media channels, including the steam greenlight campaign, and regularily post updates that are relevant to the game development and of interest to the target audience.
+* Maintain the product pages on the online marketplaces where the game is published, incuding the steam product page.
 
 #### Purchasing Manager:
 Responsibilities:
+
+
 ### Responsibility assignment
 
 * **Team member:** Edvard Aldor
