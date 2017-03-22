@@ -52,10 +52,10 @@ Responsibilities:
 Responsibilities:
 ### Responsibility assignment
 
+* **Team member:** Edvard Aldor
+* **Team member:** Fawwaz Arshad
 * **Team member:** Alexander Hjelm - Project Planner
 * **Team member:** Olof Sjödin - Internal Systems Manager
-* **Team member:** Edvard Aldor
-* **Team member:**
 
 ## Work methodology
 
