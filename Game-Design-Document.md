@@ -14,13 +14,13 @@ Target platform: PC (Windows)
 
 Engine: Löve2D 0.10
 
-### Core gameplay mechanics (brief)
-
 ## Gameplay Description
 
 ### In Short
 
-### Core gameplay mechanics (detailed)
+{INSERT NAME HERE} is a competitive puzzle game where players control falling blocks and try to form horizontal lines, which are then cleared. Each player has their own play area which only they control directly. A player loses if the fallen stack of blocks reaches the upper border of the play area, and the last player standing wins. Players may utilize various power-ups for beneficial effects that either affect themselves or the other players.
+
+### Core gameplay mechanics
 
 ### Definitions
 
