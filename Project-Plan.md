@@ -54,6 +54,8 @@ Responsibilities:
 
 * **Team member:** Alexander Hjelm - Project Planner
 * **Team member:** Olof Sjödin - Internal Systems Manager
+* **Team member:** Edvard Aldor
+* **Team member:**
 
 ## Work methodology
 
