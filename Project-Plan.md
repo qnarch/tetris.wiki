@@ -4,6 +4,8 @@
 ## Team
 ### Roles and responsibilities
 ### Responsibility assignment
+* **Team member:** Alexander Hjelm - Project Planner
+* **Team member:** Olof Sjödin - Internal Systems Manager
 ## Work methodology
 ## Action Point List
 ## Project Model
