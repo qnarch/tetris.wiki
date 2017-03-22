@@ -17,12 +17,15 @@ Responsibilities:
 
 #### Lead programmer
 Responsibilities:
+* Ensure that the programming tasks worked upon by all team members are directly related to the Game Design Document, or in some way supporting future development or features.
 * Delegate the upcoming programming tasks to all team member who work in the programming department.
 * Ensure that game development and programming is coherent with the project timeline in the project plan, and that all milestones and deadlines are met.
 * Communicate openly and efficiently with the project planner if any issues arise that will delay the game development or programming to the point where deadlines may be missed.
 
 #### Internal Systems Manager
 Responsibilities:
+* Set up and maintain the communications systems that are in use by the team, this being primarily Github, Slack and the Skype conference.
+* Host the kanban board system and ensure its uptime, as well as ensure that the board is continously backed up.
 
 #### Project Planner
 Responsibilities:
