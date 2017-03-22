@@ -22,11 +22,31 @@ Engine: Löve2D 0.10
 
 ### Core gameplay mechanics (detailed)
 
+### Definitions
+
+**Field of play** - The screen space where a single player's game instance is presented.
+
 ### Presentation
 
 ### Rules
 
+#### Core gameplay loop
+
+#### Multiplayer
+
+Up to 5 players may compete at once, each with their own field of play. All players may observe the fields of play of the other players on their own screen, as well as monitor the score of each player.
+
+* The main **goal** of competitive play is to outlast all other players. In this sense, all players are focusing on their own field of play, and may influence the other players' games via the use of power-ups.
+
+* When any 4 players have lost their own game instances, the remaining player is declared the winner and their game is aborted.
+
 ### Power ups
+
+
+
+## Network
+
+### Matchmaking
 
 ## Grapchial art style
 
