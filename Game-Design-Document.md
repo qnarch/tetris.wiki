@@ -56,7 +56,15 @@ Engine: Löve2D 0.10
 
 #### Music tracks
 
+* 1 In-game music track
+
 #### Sound clips
+
+* Land block
+* Row clear
+* Button press (UI)
+* Victory
+* Defeat
 
 ## Graphical mockup
 
