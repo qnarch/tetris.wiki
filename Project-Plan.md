@@ -51,7 +51,10 @@ Responsibilities:
 
 #### Purchasing Manager:
 Responsibilities:
-
+* Keep record of all purchases made on the game's behalf, including server hosting, publishing fees and promotional campaigns and material.
+* Perform all purchases related the the project.
+* Create, publish and maintain a project budget.
+* Keep a record over all sources of income, as well as all monetary contributions by the team members.
 
 ### Responsibility assignment
 
