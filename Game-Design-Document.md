@@ -46,7 +46,7 @@ Up to 5 players may compete at once, each with their own field of play. All play
 
 * The main **goal** of competitive play is to outlast all other players. In this sense, all players are focusing on their own field of play, and may influence the other players' games via the use of power-ups.
 
-* When any 4 players have lost their own game instances, the remaining player is declared the winner and their game is aborted.
+* When only one player remains (the 4 other players have all lost their own game instances, or are not present), this player is declared the winner and their game is aborted. Any player who have lost their own game may spectate the other players until the match is aborted.
 
 ### Power ups
 
