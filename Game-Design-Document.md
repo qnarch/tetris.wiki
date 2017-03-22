@@ -1,9 +1,12 @@
 ## Overview
 ### Theme, Genre
+Puzzle
+Competitve
 ### Target demography
 ### Technical specifications
+Target platform: PC (Windows)
+Engine: Löve2D 0.10
 ### Core gameplay mechanics (brief)
-
 ## Gameplay Description
 ### In Short
 ### Core gameplay mechanics (detailed)
