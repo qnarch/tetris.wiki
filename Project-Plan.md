@@ -74,6 +74,25 @@ Responsibilities:
 ## Documentation
 
 ## Naming conventions
+#### Git commits
+
+Git commits are to be written in imperative tense and with proper sentence construction. A git commit is descriptive of what will happen when a team member pulls a commit. The first letter of each sentence is capitalized.
+
+Examples:
+* "Create multiplayer.lua."
+* "Remove uneccessary switch-statement."
+* "Add matchmaking functionalty to mutliplayer mode."
+
+#### Git branches
+
+Standard, if branched from dev:
+
+*D"YY""MM"-descriptive-name*
+
+where: "YY" is the current year without quotation marks, "MM" is the current month without quotation marks, and descriptive-name is a string value in lowercase, where individual words are separated by dashes.
+
+Example: D1703-multiplayer-functionality, for a branch created in march, 2017, and whose main focus is multiplayer functionality.
+
 
 ## Communcation
 
