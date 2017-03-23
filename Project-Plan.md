@@ -92,9 +92,7 @@ Examples:
 
 #### Git branches
 
-Standard, if branched from dev:
-
-**D"YY""MM"-descriptive-name**
+Standard, if branched from dev: **D"YY""MM"-descriptive-name**
 
 where: "YY" is the current year without quotation marks, "MM" is the current month without quotation marks, and descriptive-name is a string value in lowercase, where individual words are separated by dashes.
 
