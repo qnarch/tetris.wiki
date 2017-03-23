@@ -73,7 +73,7 @@ Responsibilities:
 
 ## Documentation
 
-## Naming conventions
+## Naming-/Style conventions
 
 #### Lua code
 
