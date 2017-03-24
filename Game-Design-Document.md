@@ -55,10 +55,10 @@ Power ups are abilities that are occasionally awarded to a player. These abiliti
 The exact conditions for obtaining a power-up are as follows: ...
 
 The following power-ups are available:
-* **Earthquake** -
-* **Milkshake** - 
+* **Earthquake** - Selects a number of stationary blocks at random, which are then swapped with other blocks by a horizontal offset.
+* **Milkshake** - Selects a number of stationary blocks at random, which are then swapped with other blocks by a vertical offset.
 * **Board swap** - Switches the play field of the user with the one of a selected opponent. The user may use this to gain control of a less cluttered field of play and thus stay alive longer.
-* **Board clear** -
+* **Board clear** - Removes all stationary blocks on the player's field of play.
 
 ## Network
 
