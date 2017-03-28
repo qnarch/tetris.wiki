@@ -35,7 +35,6 @@ Responsibilities:
 #### Project Planner
 Responsibilities:
 * Maintain the Github wiki along with the Project Plan and the Game Design Document.
-* Lead the discussion of project management, design philosophy and potential design changes during the weekly meetings.
 * Set a project timeline with milestones and deadlines together with the managers of each department, and update this as neccessary.
 * Ensure that the other team members are up to date with the project timeline.
 * Respond to questions about design philosophy and project planning.
