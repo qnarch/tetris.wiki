@@ -3,7 +3,7 @@
 ### Development
 
 * Each team member in development will create a separate tetris implementation in the Löve engine, with the purpose of individually learning löve and lua.
-** The final tetris implementation will be constructed using the 
+ * The final tetris implementation will be constructed using the best suited solutions among the individual contributions. In this sense, the base implementation will be taken from one of the contributions, and other elements may be taken from the others.
 
 ### Art
 
