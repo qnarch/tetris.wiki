@@ -32,7 +32,7 @@ Responsibilities:
 
 #### Lead programmer
 Responsibilities:
-* Ensure that the programming tasks worked upon by all team members are directly related to the Game Design Document, or in some way supporting future development or features.
+* Ensure thrat the programming tasks worked upon by all team members are directly related to the Game Design Document, or in some way supporting future development or features.
 * Delegate the upcoming programming tasks to all team member who work in the programming department.
 * Ensure that game development and programming is coherent with the project timeline in the project plan, and that all milestones and deadlines are met.
 * Communicate openly and efficiently with the project planner if any issues arise that will delay the game development or programming to the point where deadlines may be missed.
@@ -76,7 +76,7 @@ Responsibilities:
 
 The initial prototyping phase will be characterized by an **individual learn-by-doing fashion**. Albeit the team members will be developing individually, they should promote **open communication** with each other through a predetermined medium. This way team members may share and discuss encountered problems and isights. During the initial prototyping phase, each member in the development team will develop their own tetris implementation in the same engine as the final product. Slack will be the main communication channel meanwhile.
 
-Prior through the main development phase, the all members of the development team are expected to have read through the official documentation for the game engine. In this phase, team members are **individually responsible for their learning** and understanding of the language and the game engine.
+Prior through the main development phase, all members of the development team are expected to have read through the official documentation for the game engine. In this phase, team members are **individually responsible for their learning** and understanding of the language and the game engine.
 
 Communication should be carried out in an environment which promotes regular group conversations, as well as sporadic text conversations with individual team members and groups of team members via the use of channels.
 
