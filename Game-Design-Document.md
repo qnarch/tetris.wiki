@@ -18,7 +18,7 @@ Engine: Löve2D 0.10
 
 ### In Short
 
-{INSERT NAME HERE} is a competitive puzzle game where players control falling blocks and try to form horizontal lines, which are then cleared. Each player has their own play area which only they control directly. A player loses if the fallen stack of blocks reaches the upper border of the play area, and the last player standing wins. Players may utilize various power-ups for beneficial effects that either affect themselves or the other players.
+{INSERT NAME HERE} is a competitive puzzle game where players control falling blocks and try to form horizontal lines, which are then cleared. Each player has their own play area which only they control directly. A player loses if the fallen stack of blocks reaches the upper border of the play area, and the last player standing wins. Players may utilize various special abilities for beneficial effects that either affect themselves or the other players.
 
 ### Core gameplay mechanics
 
@@ -44,23 +44,25 @@ Shapes are capable of single, double and quadruple clears, where one shape will 
 
 Up to 5 players may compete at once, each with their own field of play. All players may observe the fields of play of the other players on their own screen, as well as monitor the score of each player.
 
-* The main **goal** of competitive play is to outlast all other players. In this sense, all players are focusing on their own field of play, and may influence the other players' games via the use of power-ups.
+* The main **goal** of competitive play is to outlast all other players. In this sense, all players are focusing on their own field of play, and may influence the other players' games via the use of special abilities.
 
 * When only one player remains (the 4 other players have all lost their own game instances, or are not present), this player is declared the winner and their game is aborted. Any player who have lost their own game may spectate the other players until the match is aborted.
 
-### Power ups
+### Special abilities
 
-Power ups are abilities that are occasionally awarded to a player. These abilities are queued upon being obtained, and may be used by the player when they desire. All the power-ups have effects that are beneficial to the user, and will either change the state of the user's play field or the opponents'.
+Special abilities are effects that are occasionally awarded to a player. These abilities are queued upon being obtained, and may be used by the player when and on whichever player they desire. All the special abilities have effects that may be beneficial to the user, and will either change the state of the user's play field or the opponents'.
 
-The exact conditions for obtaining a power-up are as follows: ...
+To obtain a special ability, a player must clear a special block. When this happens, a random special ability will be added to the player's special queue, and may be used at any time by pressing the keys 1 through 5 on the keyboard. A player may only use the first special ability that is in the special queue, and the queue is only visible to the player him-/herself.
 
-The following power-ups are available:
+Special blocks appear randomly on the player's play field, as the game progresses. Special blocks always replace regular blocks as they appear.
+
+The following special abilities are available:
 * **Add row** - Add a row of blocks to the bottom of the play area.
 * **Remove row** - Remove the bottom row of blocks if the play area.
-* **Remove power-ups** - Remove all power-up blocks, including mines.
+* **Remove specials** - Remove all special blocks, including mines.
 * **Shotgun** - Remove a set of blocks, which is selected randomly from the player's grid.
 * **Gravity** - Move any suspended blocks down, thus clearing all gaps. If a player obtains a filled horizontal line using Gravity, the line will be cleared.
-* **Mines** - Turn all power-up blocks into mines. If a mine is cleared, the player loses the game.
+* **Mines** - Turn all special blocks into mines. If a mine is cleared, the player loses the game.
 * **Earthquake** - Selects a number of stationary blocks at random, which are then swapped with other blocks by a horizontal offset.
 * **Milkshake** - Selects a number of stationary blocks at random, which are then swapped with other blocks by a vertical offset.
 * **Board swap** - Switches the play field of the user with the one of a selected opponent. The user may use this to gain control of a less cluttered field of play and thus stay alive longer.
