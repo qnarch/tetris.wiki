@@ -1,5 +1,15 @@
 ## Goals
 
+### Development
+
+* Each team member in development will create a separate tetris implementation in the Löve engine, with the purpose of individually learning löve and lua.
+** The final tetris implementation will be constructed using the 
+
+### Art
+
+* The game will feature a 2D UI with custom sprites, as specified in the section "Graphical art style", in the game design document.
+* The game will feature 2 music loops, for use in the game and in all menu-screens respectively.
+
 ### Required knowledge
 
 ## Project scope
