@@ -81,6 +81,20 @@ Prior through the main development phase, all members of the development team ar
 
 Communication should be carried out in an environment which promotes regular group conversations, as well as sporadic text conversations with individual team members and groups of team members via the use of channels.
 
+## Resources
+
+The following links may be utilized when topical problems are encountered, or when a team member is searching for a pre-existing solution.
+ 
+### Develpment
+
+#### Lua
+* The lua language fourms at Corona Labs: https://forums.coronalabs.com/forum/522-lua-language/
+
+#### LÖVE
+
+* The official LÖVE wiki: https://love2d.org/wiki/Main_Page
+* The official LÖVE forums: https://love2d.org/forums/
+
 ## Action Point List
 
 ## Time plan
