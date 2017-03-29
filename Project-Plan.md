@@ -74,9 +74,13 @@ Responsibilities:
 
 ## Work methodology
 
-## Action Point List
+The initial prototyping phase will be characterized by an **individual learn-by-doing fashion**. Albeit the team members will be developing individually, they should promote **open communication** with each other through a predetermined medium. This way team members may share and discuss encountered problems and isights. During the initial prototyping phase, each member in the development team will develop their own tetris implementation in the same engine as the final product. Slack will be the main communication channel meanwhile.
 
-## Project Model
+Prior through the main development phase, the all members of the development team are expected to have read through the official documentation for the game engine. In this phase, team members are **individually responsible for their learning** and understanding of the language and the game engine.
+
+Communication should be carried out in an environment which promotes regular group conversations, as well as sporadic text conversations with individual team members and groups of team members via the use of channels.
+
+## Action Point List
 
 ## Time plan
 
