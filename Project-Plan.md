@@ -19,9 +19,9 @@ have fun?
 
 ### Supervised testing
 
-* Göra ett protokoll för testledarna att fylla i
+* Göra ett protokoll för testledarna att fylla i under övervakad testing
 * Göra en urvalsgrupp för övervakad testing
-* Perform one supervised test run with all the testing participants
+* Perform one supervised test run with all the testing participants, after the prototype has been finalized.
 
 ### Unsupervised testing
 
