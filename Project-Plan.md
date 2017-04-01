@@ -29,6 +29,7 @@ have fun?
 * Create a test protocol for the private beta testers to fill in.
 * Find a distribution channel for sending the beta product to the testing participants.
 * Run a private beta test for a fixed period of time.
+* improve the final product by using the data and feedback from the unsupervised testing run.
 
 ### Marketing
 
