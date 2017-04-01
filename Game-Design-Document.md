@@ -72,7 +72,7 @@ The following special abilities are available:
 
 ### Matchmaking
 
-## Grapchial art style
+## Graphical art style
 
 ### Sound, Music
 
