@@ -28,7 +28,7 @@ have fun?
 * Compile a group of private beta testers.
 * Create a test protocol for the private beta testers to fill in.
 * Create a distribution channel for sending the beta product to the testing participants.
-* 
+* Run a private beta testing run for a fixed period of time.
 
 ### Marketing
 
