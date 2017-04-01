@@ -16,6 +16,7 @@ have fun?
 
 * Each team member in development will create a separate tetris implementation in the Löve engine, with the purpose of individually learning löve and lua (the final tetris implementation may be constructed using the individual team contributions as a code base).
 * Prior to the main development phase, each member of the development team will read through the Löve engine introduction at http://sheepolution.com/learn/book/contents.
+* Create a prototype based on the specefications in the design document.
 
 ### Supervised testing
 
