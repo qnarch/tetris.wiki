@@ -20,7 +20,7 @@ have fun?
 
 ### Marketing
 
-* 
+* Publish the game on a third party platform
 
 ### Art
 
