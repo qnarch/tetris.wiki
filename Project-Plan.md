@@ -22,6 +22,7 @@ have fun?
 * Göra ett protokoll för testledarna att fylla i under övervakad testing
 * Göra en urvalsgrupp för övervakad testing
 * Perform one supervised test run with all the testing participants, after the prototype has been finalized.
+* Create a list of changes to be made to the prototype, using the data and feedback from the supervised testing run.
 
 ### Unsupervised testing
 
@@ -29,7 +30,7 @@ have fun?
 * Create a test protocol for the private beta testers to fill in.
 * Find a distribution channel for sending the beta product to the testing participants.
 * Run a private beta test for a fixed period of time.
-* improve the final product by using the data and feedback from the unsupervised testing run.
+* Improve the final product by using the data and feedback from the unsupervised testing run.
 
 ### Marketing
 
