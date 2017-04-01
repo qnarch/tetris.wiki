@@ -9,7 +9,7 @@
 ### Art
 
 * The game will feature a 2D UI with custom sprites, as specified in the section "Graphical art style", in the game design document.
-* The game will feature 2 music loops, for use in the game and in all menu-screens respectively.
+* The game will feature a number of music loops, for use in the game and in all menu-screens respectively.
 
 ## Team
 
