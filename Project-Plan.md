@@ -95,6 +95,12 @@ Responsibilities:
 * **Team member:** Alexander Hjelm - Project Planner
 * **Team member:** Olof Sjödin - Lead Developer, Internal Systems Manager
 
+### External connections
+
+* Kajt - Expert, Art
+* Stefan Berggren - Expert, game development (To be asked)
+* Fabian Ström - Expert, C programming (To be asked)
+
 ## Work methodology
 
 The initial prototyping phase will be characterized by an **individual learn-by-doing fashion**. Albeit the team members will be developing individually, they should promote **open communication** with each other through a predetermined medium. This way team members may share and discuss encountered problems and isights. During the initial prototyping phase, each member in the development team will develop their own tetris implementation in the same engine as the final product. Slack will be the main communication channel meanwhile.
