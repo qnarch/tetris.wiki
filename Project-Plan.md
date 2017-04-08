@@ -45,7 +45,6 @@ The goal of this project is to make and publish a game with the purpose of:
 #### Internal Systems Manager
 Responsibilities:
 * Set up and maintain the communications- and project management systems that are in use by the team, this being primarily Github, Slack and the Skype conference.
-* Host the kanban board system and ensure its uptime, as well as ensure that the board is continously backed up.
 
 #### Lead Artist
 Responsibilities:
@@ -91,10 +90,10 @@ Responsibilities:
 
 ### Responsibility assignment
 
-* **Team member:** Edvard Aldor
-* **Team member:** Fawwaz Arshad
+* **Team member:** Edvard Aldor - Test Leader
+* **Team member:** Fawwaz Arshad - Lead Artist
 * **Team member:** Alexander Hjelm - Project Planner
-* **Team member:** Olof Sjödin - Internal Systems Manager
+* **Team member:** Olof Sjödin - Lead Developer, Internal Systems Manager
 
 ## Work methodology
 
