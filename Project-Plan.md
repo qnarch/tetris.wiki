@@ -129,6 +129,12 @@ The following links may be utilized when topical problems are encountered, or wh
 
 ## Documentation
 
+### Working with Git
+
+Any feature changes or larger changes to the code or project directory shall be entered into the dev branch from a separate fork via a pull request. The pull request should be subject to internal discussion during a conference or a physical meeting before being accepted into the dev branch.
+
+Minor changes and bugfixes that have been previousely agreed upon by the team can be committed directly to the dev branch in the main fork.
+
 ### Naming-/Style conventions
 
 #### Lua code
