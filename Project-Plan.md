@@ -1,14 +1,10 @@
 ## Purpose
 
-To boldly go where no man has ever gone before.
+The goal of this project is to make and publish a game with the purpose of:
 
-To make and publish a game with the purpose of
-
-learning to work in a team in a game project.
-
-learning to market and publish a game
-
-have fun?
+* learning to work in a team in a game project.
+* learning to plan, market, test and publish a game according to industry standard.
+* having fun.
 
 ## Goals
 
