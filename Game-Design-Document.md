@@ -87,8 +87,8 @@ The following special abilities are available:
 
 #### In-game sprites
 * Background UI
-* 2D grid (background)
-* Tile/Block (multicolored)
+* Play field (background image without grid)
+* Tile/Block (multicolored) or ready shapes
 
 #### Menu sprites
 
@@ -96,6 +96,12 @@ The following special abilities are available:
 * Button
 * Slider
 * Dropdown menu
+
+Menu sprites should preferably be in vector format.
+
+#### Fonts
+
+* One font for in-game text
 
 ### SFX
 
